@@ -420,6 +420,9 @@
 						},
 						"typography": {
 							"textDecoration": "none"
+						},
+						"color": {
+							"text": "var:preset|color|contrast"
 						}
 					}
 				},
@@ -655,6 +658,9 @@
 					}
 				},
 				"shadow": "none"
+			},
+			"core/query-title": {
+				"css": "border-radius: 28px; text-align: center;"
 			}
 		},
 		"elements": {
