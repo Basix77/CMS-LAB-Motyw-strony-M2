@@ -1,5 +1,5 @@
 {
-	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"$schema": "https://schemas.wp.org/trunk/theme.json",
 	"version": 3,
 	"settings": {
 		"appearanceTools": true,
@@ -725,7 +725,7 @@
 			},
 			"heading": {
 				"color": {
-					"gradient": "linear-gradient(100deg,rgba(107,80,0,0.26) 0%,rgba(102,56,0,0.7) 100%)",
+					"gradient": "linear-gradient(100deg, color-mix(in srgb, var(--wp--preset--color--accent-3) 26%, transparent) 0%, color-mix(in srgb, var(--wp--preset--color--accent-3) 70%, transparent) 100%)",
 					"text": "var(--wp--preset--color--contrast)"
 				},
 				"typography": {
