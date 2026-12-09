@@ -58,3 +58,19 @@ function propeller_it_dopisek_pod_wpisem( $content ) {
 	return $content;
 }
 add_filter( 'the_content', 'propeller_it_dopisek_pod_wpisem' );
+
+/**
+ * Filtr: krótsze zajawki (25 słów zamiast domyślnych 55). Filtr zawsze zwraca wartość.
+ * Działa wszędzie, gdzie WordPress sam tworzy zajawkę przez get_the_excerpt(),
+ * np. w kanale RSS (/feed/) i w motywach klasycznych.
+ * Uwaga: blok Zajawka (core/post-excerpt) w szablonach motywu blokowego
+ * na czas renderowania nadpisuje ten filtr i używa własnego atrybutu
+ * excerptLength – dlatego w index/archive/search.html ustawiamy go na 25.
+ *
+ * @param int $length Domyślna długość zajawki w słowach.
+ * @return int
+ */
+function propeller_it_dlugosc_zajawki( $length ) {
+	return 25;
+}
+add_filter( 'excerpt_length', 'propeller_it_dlugosc_zajawki', 20 );

@@ -4,7 +4,7 @@
  * Slug: propeller-it/stopka-dolna
  * Categories: footer
  * Inserter: no
- * Description: Prawa autorskie, link do polityki prywatności i oznaczenie treści z AI.
+ * Description: Prawa autorskie, link do polityki prywatności i oznaczenie treści i grafik z AI.
  *
  * @package propeller-it
  */
@@ -19,6 +19,6 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"fontSize":"small"} -->
-<p class="has-small-font-size"><?php esc_html_e( 'Treści tekstowe na stronie zostały przygotowane przy użyciu AI.', 'propeller-it' ); ?></p>
+<p class="has-small-font-size"><?php esc_html_e( 'Treści tekstowe i logo zostały przygotowane przy użyciu AI (ChatGPT).', 'propeller-it' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
