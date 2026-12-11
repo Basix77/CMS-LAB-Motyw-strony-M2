@@ -160,6 +160,8 @@ Co widać na zrzucie: brązowy pasek przy tytule (działa `page-o-nas.php`), br�
 
 ## 12. Zrzuty ekranu
 
+5 zrzutów zgodnie z listą oddania L05: strona główna, „O nas”, styl bloku w edytorze, widok mobilny oraz motyw potomny z ćwiczenia L05.
+
 **Strona główna**
 
 ![Strona główna](zrzuty/strona-glowna.png)
@@ -168,17 +170,9 @@ Co widać na zrzucie: brązowy pasek przy tytule (działa `page-o-nas.php`), br�
 
 ![O nas](zrzuty/o-nas.png)
 
-**„Oferta” ze wzorcem Usługi**
+**Style bloków w edytorze: „Karta” (zaznaczona grupa, styl widoczny w panelu Styles) i „Z cieniem” (przycisk pod nią).** Ten zrzut pochodzi z czystego Playground po instalacji ZIP-a z Create Block Theme, dlatego interfejs jest po angielsku.
 
-![Oferta](zrzuty/oferta.png)
-
-**Styl bloku „Z cieniem” w edytorze**
-
-![Styl Z cieniem w edytorze](zrzuty/styl-bloku-z-cieniem-edytor.png)
-
-**Styl bloku „Karta” w edytorze.** Ten zrzut pochodzi z czystego Playground po instalacji ZIP-a z Create Block Theme, dlatego interfejs jest po angielsku.
-
-![Styl Karta w edytorze](zrzuty/styl-bloku-karta-edytor.png)
+![Style bloków Karta i Z cieniem w edytorze](zrzuty/styl-bloku-karta-edytor.png)
 
 **Widok mobilny strony głównej**
 
