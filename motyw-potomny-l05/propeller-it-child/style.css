@@ -1,0 +1,46 @@
+/*
+Theme Name:   Propeller IT Child
+Template:     twentytwentyone
+Description:  Ćwiczenie L05 G1: motyw potomny Twenty Twenty-One w barwach Propeller IT (MP2, laboratorium CMS).
+Author:       Basix77
+Version:      1.0.0
+Requires PHP: 7.4
+License:      GNU General Public License v2 or later
+License URI:  https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain:  propeller-it-child
+*/
+
+/* Kolory i krój z identyfikacji Propeller IT (te same wartości co w motywie blokowym). */
+@font-face {
+	font-family: "Manrope";
+	src: url("assets/fonts/Manrope-VariableFont_wght.woff2") format("woff2");
+	font-weight: 200 800;
+	font-display: swap;
+}
+
+:root {
+	--pit-accent: #6b4f2e; /* brąz marki, kontrast na białym 7,55:1 */
+	--pit-text: #111111;
+	--heading--font-family: "Manrope", sans-serif; /* zmienna krojów nagłówków w TT1 */
+}
+
+/* Kolor linków */
+a,
+.site a:not(.wp-block-button__link) {
+	color: var(--pit-accent);
+}
+
+/* Krój i waga nagłówków */
+h1, h2, h3, h4, h5, h6,
+.entry-title,
+.site-title {
+	font-family: "Manrope", sans-serif;
+	font-weight: 600;
+	color: var(--pit-text);
+}
+
+/* Widoczna klasa tylko na stronie O nas (szablon page-o-nas.php) */
+.pit-o-nas .entry-header {
+	border-left: 6px solid var(--pit-accent);
+	padding-left: 1rem;
+}

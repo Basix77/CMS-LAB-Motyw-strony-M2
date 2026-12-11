@@ -37,6 +37,8 @@ Strona z MP1 działała na Twenty Twenty-Five, czyli na motywie blokowym. Cały 
 | `patterns/strona-404.php` | Treść strony 404 (ukryta we Wstawiaczu). |
 | `styles/sections/section-1.json` | Styl sekcji „Style 1” z TT5 (beżowe tło `accent-5`), używany w stopce i CTA. |
 | `assets/fonts/` | Czcionki Manrope i Fira Code hostowane lokalnie (z TT5). |
+| `zrzuty/` | Zrzuty ekranu do dokumentacji (pkt 12). |
+| `motyw-potomny-l05/propeller-it-child/` | Osobny motyw potomny Twenty Twenty-One: ćwiczenie L05 G1 i G2 (pkt 11). Nie jest częścią motywu blokowego. |
 
 ## 3. Hierarchia szablonów (widok → szablon → dlaczego)
 
@@ -130,6 +132,7 @@ Czcionki są hostowane lokalnie (`assets/fonts/`), bez Google Fonts. To ważne d
 - Tagi wersji przez Releases (np. `v0.4.0`). Przed tagiem podnoszę `Version` w `style.css`.
 - **Create Block Theme:** w edytorze witryny zmieniłam kolory marki i szerokość logo (160 → 180 px). Przed zapisem zmiany były tylko w bazie danych. Po „Save Changes to Theme” trafiły do plików `theme.json` i `parts/header.html` (commit „Create Block Theme: kolory marki i większe logo…”). Opcje: bez „Save Fonts” (czcionki już są w motywie), bez „Save Patterns” (wzorzec Hero z MP1 zostaje w bazie), z „Remove Navigation Refs” (bez numeru menu z mojej bazy).
 - `.gitignore` pomija `*.zip`, `node_modules/` i `.DS_Store`.
+- ZIP z Create Block Theme (Export Zip, wersja 1.0.0) zainstalowałam testowo w czystym Playground. Motyw działa, a zrzut stylu „Karta” w pkt 12 pochodzi właśnie z tej instalacji.
 
 ## 11. Zadania z L05 (motyw potomny) w wersji blokowej
 
@@ -143,9 +146,47 @@ Karta L05 jest pisana pod motyw potomny. Odpowiedniki w moim motywie:
 | Filtry `excerpt_length`, `the_content` i akcja z tłumaczeniami | Są w `functions.php` (pkt 4). |
 | `register_block_style` „Z cieniem” i „Karta” | Są w `functions.php` (pkt 5). |
 
+### Ćwiczenie L05 G1–G2: motyw potomny Twenty Twenty-One
+
+Żeby zrobić też obowiązkowe zadania L05 G1 i G2 dosłownie, w folderze `motyw-potomny-l05/propeller-it-child/` jest mały motyw potomny klasycznego motywu Twenty Twenty-One. Przetestowałam go w czystym WordPress Playground (zrzut `zrzuty/motyw-potomny-o-nas.png`).
+
+| Plik | Co robi |
+|---|---|
+| `style.css` | Nagłówek z `Template: twentytwentyone` (nazwa **folderu** rodzica; błędna nazwa = motyw uszkodzony). Nadpisuje kolor linków (`#6b4f2e`, brąz marki) i krój nagłówków (Manrope, plik w `assets/fonts/`). Pasek po lewej przy tytule pokazuje się tylko na stronie „O nas”. |
+| `functions.php` | Akcja `wp_enqueue_scripts` → `propeller_it_child_enqueue_styles()` ładuje arkusz potomka z zależnością od `twenty-twenty-one-style`, czyli po arkuszu rodzica. |
+| `page-o-nas.php` | Szablon tylko dla strony o slugu `o-nas` (hierarchia: `page-o-nas.php` potomka → `page.php` rodzica → `index.php`). Rodzic otwiera `<main>` w `header.php`, więc szablon wypisuje tylko `<article>` z klasą `pit-o-nas`. |
+
+Co widać na zrzucie: brązowy pasek przy tytule (działa `page-o-nas.php`), brązowy link, krój Manrope. Tło zostało zielone, bo motyw potomny dziedziczy wszystko po rodzicu i nadpisuje tylko to, co sam zdefiniuje. Karta wymaga zmiany co najmniej linków i kroju nagłówków. Tytuł ma cienką wagę rodzica, bo selektor rodzica `h1.entry-title` jest bardziej szczegółowy niż mój `.entry-title`. Plików rodzica nie zmieniałam.
+
 ## 12. Zrzuty ekranu
 
-Folder `zrzuty/`: `strona-glowna.png` (strona główna), `o-nas.png` („O nas”), `oferta.png` („Oferta” ze wzorcem Usługi), `styl-bloku-z-cieniem-edytor.png` (styl bloku „Z cieniem” w edytorze), `widok-mobilny-strona-glowna.png` (strona główna na telefonie).
+**Strona główna**
+
+![Strona główna](zrzuty/strona-glowna.png)
+
+**„O nas” (szablon `page-o-nas.html`)**
+
+![O nas](zrzuty/o-nas.png)
+
+**„Oferta” ze wzorcem Usługi**
+
+![Oferta](zrzuty/oferta.png)
+
+**Styl bloku „Z cieniem” w edytorze**
+
+![Styl Z cieniem w edytorze](zrzuty/styl-bloku-z-cieniem-edytor.png)
+
+**Styl bloku „Karta” w edytorze.** Ten zrzut pochodzi z czystego Playground po instalacji ZIP-a z Create Block Theme, dlatego interfejs jest po angielsku.
+
+![Styl Karta w edytorze](zrzuty/styl-bloku-karta-edytor.png)
+
+**Widok mobilny strony głównej**
+
+![Widok mobilny](zrzuty/widok-mobilny-strona-glowna.png)
+
+**Motyw potomny Twenty Twenty-One: strona „O nas” (ćwiczenie L05)**
+
+![Motyw potomny O nas](zrzuty/motyw-potomny-o-nas.png)
 
 ## 13. Znane ograniczenia
 
